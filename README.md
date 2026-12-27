@@ -1,4 +1,4 @@
-# sentence-domain
+# Sentence Domain
 
 Web addresses that read as a sentence: `sunday-dinner.warms.us` says "Sunday dinner warms us." Two skills for your AI assistant:
 
@@ -16,28 +16,9 @@ Try it with:
 
 ## Setup
 
-**Claude Code**
+Adding this plugin also adds the Message Domains connector, which rent-address uses. You sign in to it on Message Domains' own page. sentence-address works without it.
 
-```
-/plugin marketplace add messagedomains-us/sentence-domain
-/plugin install sentence-domain@messagedomains
-```
-
-**Codex, Cursor, GitHub Copilot and other agents that read skills**
-
-```
-npx skills add messagedomains-us/sentence-domain
-```
-
-**Gemini CLI**
-
-```
-gemini extensions install https://github.com/messagedomains-us/sentence-domain
-```
-
-**Claude on the web, desktop or phone:** add a custom connector named Message Domains at `https://messagedomains.us/mcp`, then ask for an address.
-
-The plugin installs add the Message Domains connector for you. You sign in to it on Message Domains' own page. sentence-address works without it.
+For other AI apps, see the [setup steps on GitHub](https://github.com/messagedomains-us/sentence-domain).
 
 ## Buy or rent
 
@@ -64,17 +45,19 @@ Message Domains' prices, checked December 26, 2026. Sales tax may be added, and 
 - A month and a quarter renew until you cancel. The other terms are paid once and end.
 - It is a lease. You never own the address, and it stops working when the term ends.
 - Nothing is held for you before you pay. Ending a lease early is not refunded.
+- An address that names a real person costs three times the first price (a page of its own is added on top), for one or two years only, after an ID check. It has to be a public figure or your own legal name.
+- You must be 18 or older.
 
 ## What your assistant can do with the Message Domains connector
 
 | | |
 |---|---|
-| **Look** | Search addresses, check one, and read its price and your own leases |
-| **Prepare** | Make a checkout link, and cancel a checkout that you haven't paid |
+| **Look** | See the verbs, search addresses and check one with its price. See your own leases, checkouts and pages |
+| **Prepare** | Make a checkout or renewal link, or one link for several addresses if you are an organization on Message Domains' organization plan ($99 a month or $990 a year, separate from the leases). Cancel a checkout that you haven't paid |
 | **Pay** | Nothing. You open the link, make the statements it asks for, and pay on Message Domains' page |
 | **Change** | Send an address you rent to another site |
-| **Publish** | Put up the page of an address you rent. The skill shows you a private preview first and asks for your yes |
-| **Store** | Pictures you give it for your page, and your request to hear by email when a taken address comes free |
+| **Publish** | Put up the page of an address you rent. The skill shows you a private preview first, a link that works for 24 hours, and asks for your yes |
+| **Store** | Pictures you give it for your page, your request to hear by email when a taken address comes free (it can take that back too), and your vote for a verb that isn't offered yet |
 
 Message Domains checks every address, page and target site against its [content policy](https://messagedomains.us/content-policy), and can refuse them.
 
@@ -87,11 +70,15 @@ Message Domains checks every address, page and target site against its [content 
 
 ## What is received and kept
 
-- **When it checks whether an address is free:** the name goes to Message Domains, or to the public registry that runs .com, .net or .org. No account is needed for that.
+- **When it checks whether an address is free:** the name goes to Message Domains, or to the public registry that runs the ending: Verisign for .com and .net, Public Interest Registry for .org. No account is needed for that.
 - **From your assistant:** only what it sends to Message Domains' tools, not your conversation.
-- **When you rent:** your email address, your state and your answers at checkout, the address, the site or page, and your lease and billing history. Card numbers go only to Stripe.
-- **Checks:** addresses, page text and target sites go to AI models from several companies, without your name, email or payment details.
-- Message Domains doesn't sell personal information or train models on it. Visitors to a leased address get no cookies.
+- **When you rent:** your email address, your state and your answers at checkout, the address, the site or page and its pictures, and your lease and billing history. Card numbers go only to Stripe.
+- **If an ID check is needed:** Stripe does it. Message Domains keeps the result and the name on the ID, and never receives the ID pictures or the selfie.
+- **Checks:** addresses, page text, pictures and target sites go to AI models from Anthropic, OpenAI, Google and xAI, with your buyer type and state, and without your name, email or payment details.
+- **How long:** your statements, page versions and check results for at least 5 years after the lease ends, and payment records for 7 years. A request to hear when an address comes free is deleted once the email is sent.
+- **Visitors to a leased address** get no cookies. Message Domains counts visits and never stores an IP address in readable form.
+- Message Domains doesn't sell personal information or train models on it.
+- You can download your data or ask to delete your account on your account page, or write to privacy@messagedomains.us.
 
 Read before using it: [privacy notice](https://messagedomains.us/privacy), [terms](https://messagedomains.us/terms), [content policy](https://messagedomains.us/content-policy).
 
