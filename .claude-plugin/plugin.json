@@ -1,0 +1,29 @@
+{
+  "name": "sentence-domain",
+  "displayName": "Sentence Domain",
+  "version": "1.0.0",
+  "description": "Think up a web address that reads as a sentence, such as sunday-dinner.warms.us, for a launch, gift, event or cause. Covers domains to buy and addresses to rent from Message Domains.",
+  "author": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@messagedomains.us",
+    "url": "https://messagedomains.us"
+  },
+  "homepage": "https://messagedomains.us/?utm_source=plugin&utm_medium=claude-code&utm_campaign=sentence-domain",
+  "repository": "https://github.com/messagedomains-us/sentence-domain",
+  "license": "MIT",
+  "keywords": [
+    "domain names",
+    "domain ideas",
+    "domain hack",
+    "memorable link",
+    "vanity url",
+    "web address",
+    "event",
+    "gift",
+    "message domains"
+  ],
+  "documentationUrl": "https://github.com/messagedomains-us/sentence-domain",
+  "privacyPolicyUrl": "https://messagedomains.us/privacy",
+  "termsOfServiceUrl": "https://messagedomains.us/terms",
+  "icon": "./.claude-plugin/icon.png"
+}

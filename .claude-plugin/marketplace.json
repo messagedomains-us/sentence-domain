@@ -1,0 +1,15 @@
+{
+  "name": "messagedomains",
+  "description": "Message Domains' plugins for Claude Code",
+  "owner": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@messagedomains.us"
+  },
+  "plugins": [
+    {
+      "name": "sentence-domain",
+      "source": "./",
+      "description": "Think up a web address that reads as a sentence, such as sunday-dinner.warms.us, for a launch, gift, event or cause. Covers domains to buy and addresses to rent from Message Domains."
+    }
+  ]
+}
