@@ -1,6 +1,8 @@
-# sentence-domain
+# Sentence Domain: find a web address that reads as a sentence
 
-Web addresses that read as a sentence: `sunday-dinner.warms.us` says "Sunday dinner warms us." Two skills for your AI assistant:
+Sentence Domain is a free skill pack for Claude, Codex, Gemini CLI, Cursor and other AI assistants. Tell it what you want to say, and it answers with 6 to 10 web addresses that read as a sentence, checks which are free, and says what each costs. `sunday-dinner.warms.us` says "Sunday dinner warms us." It covers domains to buy and keep, and addresses to rent from Message Domains for a day, a week or longer.
+
+![Animated example: web addresses that read as a sentence, suggested in a chat](assets/demo.gif)
 
 | Skill | What it does | Needs |
 |---|---|---|
@@ -39,7 +41,9 @@ gemini extensions install https://github.com/messagedomains-us/sentence-domain
 
 The plugin installs add the Message Domains connector for you. You sign in to it on Message Domains' own page. sentence-address works without it.
 
-## Buy or rent
+## Should you buy a domain or rent an address?
+
+Buy a domain for anything meant to last. Rent an address for something short: a day, a week, a campaign, a gift, a sign.
 
 | | A domain to buy | An address to rent |
 |---|---|---|
@@ -47,8 +51,6 @@ The plugin installs add the Message Domains connector for you. You sign in to it
 | Sold by | Any registrar | Message Domains |
 | Cost | Often $10 to $50 a year, sometimes far more | See below |
 | Good for | Anything meant to last | A day, a week, a campaign, a gift, a sign |
-
-For anything meant to last, the skill recommends a domain to buy.
 
 Message Domains' prices, checked December 26, 2026. Sales tax may be added, and the [price list](https://messagedomains.us/pricing) is the one that counts:
 
